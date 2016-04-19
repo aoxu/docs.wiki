@@ -1,1 +1,1 @@
-Welcome to the docs wiki!
+[配置大百科](https://github.com/aoxu/docs/wiki/%E9%85%8D%E7%BD%AE%E5%A4%A7%E7%99%BE%E7%A7%91)
