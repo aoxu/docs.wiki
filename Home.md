@@ -1,1 +1,1 @@
-[配置大百科](https://github.com/aoxu/docs/wiki/%E9%85%8D%E7%BD%AE%E5%A4%A7%E7%99%BE%E7%A7%91)
+[系统配置百科](https://github.com/aoxu/docs/wiki/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE%E7%99%BE%E7%A7%91)
