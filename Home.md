@@ -3,3 +3,5 @@
 [1代系统配置百科](https://github.com/aoxu/docs/wiki/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE%E7%99%BE%E7%A7%91)
 
 [1代战斗配置百科](https://github.com/aoxu/docs/wiki/%E6%88%98%E6%96%97%E9%85%8D%E7%BD%AE%E7%99%BE%E7%A7%91)
+
+[2代内容配置](https://github.com/aoxu/docs/wiki/2%E4%BB%A3%E5%86%85%E5%AE%B9%E9%85%8D%E7%BD%AE)
