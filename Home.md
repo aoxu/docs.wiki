@@ -10,5 +10,7 @@
 
 [2代战斗配置](https://github.com/aoxu/docs/wiki/2代战斗配置)
 
+[文案配置](https://github.com/aoxu/docs/wiki/%E6%96%87%E6%A1%88%E9%85%8D%E7%BD%AE)
+
 ## 工具
 [在线JSON编辑器](http://www.kjson.com/jsoneditor/)
