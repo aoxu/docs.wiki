@@ -13,7 +13,7 @@
 [文案配置](https://github.com/aoxu/docs/wiki/%E6%96%87%E6%A1%88%E9%85%8D%E7%BD%AE)
 
 ## 工具
-[在线JSON编辑器](http://www.kjson.com/jsoneditor/)
+在线JSON编辑器 [工具1](http://www.kjson.com/jsoneditor/) [工具2](http://jsoneditoronline.org/)
 
 ## 常用信息
 [iOS、Android适配设备分辨率](https://github.com/aoxu/docs/wiki/iOS%E3%80%81Android%E9%80%82%E9%85%8D%E8%AE%BE%E5%A4%87%E5%88%86%E8%BE%A8%E7%8E%87)
