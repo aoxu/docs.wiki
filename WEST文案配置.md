@@ -36,3 +36,6 @@
 `1 flintstone / 1h for 6h`  
 写成  
 `1<img src='ui://CommonUI/Ore1' width='100' height='100'/>/ 1h for 6h`  
+
+## 邮件文案
+邮件Id 1-FB点赞奖励 2-赛季结束奖励 3-感谢名单邮件奖励 101-VIP每日邮件奖励 1001-删除奖励邮件。
