@@ -31,3 +31,8 @@
 7 兔子
 8 粉红猫
 ```
+
+## 矿石文案配置
+`1 flintstone / 1h for 6h`  
+写成  
+`1<img src='ui://CommonUI/Ore1' width='100' height='100'/>/ 1h for 6h`  
