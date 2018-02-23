@@ -1,6 +1,6 @@
 ## 文案修改与生成方法
-文案csv文件路径 `Assets/Plugins/Editor/Translation/translation.csv` （在Mac下请用Numbers打开编辑，否则中文编码不是UTF-8，会导致乱码）  
-从csv生成国际化文件：在Unity菜单中选择Tools - 文案国际化转换，注意看Unity左下角有没有报错信息，如果出现错误，需要找开发解决。
+文案po文件路径 `Assets/Plugins/Editor/Translation/POT` 
+po文件，在Mac下请用Poedit([点击此处访问官网下载](https://poedit.net/))打开编辑    
 
 ## 牛仔NPC说话文案
 ### 引导文案
