@@ -40,5 +40,5 @@ po文件，在Mac下请用Poedit([点击此处访问官网下载](https://poedit
 `1<img src='ui://CommonUI/Ore1' width='100' height='100'/>/ 1h for 6h`  
 
 ## 邮件文案
-在 `Assets/CloudBundle/Lua`路径下，修改mailContent.json
+在 `Assets/CloudBundle/Lua`路径下，修改mailContent.json  
 邮件Id 1-FB点赞奖励 2-赛季结束奖励 3-感谢名单邮件奖励 101-VIP每日邮件奖励 1001-删除奖励邮件。
