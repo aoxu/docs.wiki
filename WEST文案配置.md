@@ -4,8 +4,7 @@ po文件，在Mac下请用Poedit([点击此处访问官网下载](https://poedit
 
 ## 牛仔NPC说话文案
 ### 引导文案
-配置路径 `Assets/Plugins/Editor/ConvertTools/CsvSource/foreman.csv`  
-[点这里打开示例配置](https://docs.google.com/spreadsheets/d/1Ue9dmZ-IS-H8J9bcAcoJPN-Fe4IeCG87MqTk065l3h4/edit?usp=sharing)  
+配置路径 `Assets/CloudBundle/LuaSource/human.lua`  
 红字部分为配置项。guideLayer1Words1表示第1个矿层说的第1句话，下面为文案key，所有牛仔用相同的key即可。  
 ### 个性化问候语
 跟上面引导文案在同一个地方配置。示例配置中的蓝字部分为配置项。
