@@ -15,6 +15,8 @@
 ## WEST配置
 [WEST战斗配置](https://github.com/aoxu/docs/wiki/WEST%E6%88%98%E6%96%97%E9%85%8D%E7%BD%AE)
 
+[WEST联盟配置](https://github.com/aoxu/docs/wiki/WEST%E8%81%94%E7%9B%9F%E9%85%8D%E7%BD%AE)
+
 [WEST文案配置](https://github.com/aoxu/docs/wiki/WEST%E6%96%87%E6%A1%88%E9%85%8D%E7%BD%AE)
 
 ## 工具
