@@ -4,4 +4,5 @@
 ```
 Assets/Plugins/Editor/ConvertTools/CsvSource/Foreman/Growth/Attribute/AttributeConfig1.csv
 ```
+从csv转json生成时，选择生成所有配置，但是只提交foreman.json
 
