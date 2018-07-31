@@ -9,12 +9,18 @@ po文件，在Mac下请用Poedit([点击此处访问官网下载](https://poedit
 ### 个性化问候语
 跟上面引导文案在同一个地方配置。示例配置中的蓝字部分为配置项。
 
-## 牛仔技能文案
+## 牛仔矿层技能文案
 配置路径 `Assets/Plugins/Editor/ConvertTools/CsvSource/Ability/ability.csv`
 查询被动技能产出的矿石种类，流程如下：
 1. 参数列的数字表示生产线id。
 2. 打开生产线配置 `Assets/Plugins/Editor/ConvertTools/CsvSource/ProductLine/productLine.csv`。根据生产线id找到对应的行，然后第2列就是矿石种类，第3列为每个周期的产出数量，第4列为每个周期的时长。
 3. 打开物品配置 `Assets/Plugins/Editor/ConvertTools/CsvSource/Object` 通过第1列可以找到矿石种类对应的行，然后第4列为矿石名字的文案key，就能知道被动技能产出的是哪种矿石。
+
+## 牛仔战斗技能文案
+在`heroSkill.lua`中有战斗技能等级的文案key配置，比如  
+最常见的增加伤害的key是`heroSkillIdLevelDamage`  
+增加时间的key是`heroSkillIdLevelTime`  
+增加（治疗）血量的key是`heroSkillIdLevelHP`  
 
 ## 牛仔/武器/装备/道具命名
 在 `Assets/Resources/Images`下可以找到各种类型的图标文件夹，进去就能看到按id命名的图标。
