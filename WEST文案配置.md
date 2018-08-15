@@ -43,3 +43,7 @@ cowboy1nightwords1
 ## 邮件文案
 在 `Assets/CloudBundle/Lua`路径下，修改mailContent.json  
 邮件Id 1-FB点赞奖励 2-赛季结束奖励 3-感谢名单邮件奖励 101-VIP每日邮件奖励 1001-删除奖励邮件。
+103 小月卡立即获得奖励邮件文案id  
+101 小月卡每日奖励邮件文案id  
+104 大月卡立即获得奖励邮件文案id  
+105 大月卡每日奖励邮件文案id  
